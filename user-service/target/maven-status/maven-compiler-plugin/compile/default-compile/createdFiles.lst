@@ -1,0 +1,7 @@
+com\arch\user\Main$UserHandler.class
+com\arch\user\model\User.class
+com\arch\user\repository\InMemoryUserRepository.class
+com\arch\user\model\Admin.class
+com\arch\user\repository\UserRepository.class
+com\arch\user\Main.class
+com\arch\user\model\Developer.class

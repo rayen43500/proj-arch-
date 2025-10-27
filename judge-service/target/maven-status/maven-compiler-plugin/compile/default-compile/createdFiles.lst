@@ -1,0 +1,9 @@
+com\arch\judge\Main.class
+com\arch\judge\model\Submission.class
+com\arch\judge\Main$EvaluateHandler.class
+com\arch\judge\validator\SyntaxValidator.class
+com\arch\judge\validator\CompilationValidator.class
+com\arch\judge\validator\SubmissionValidator.class
+com\arch\judge\model\Submission$TestCase.class
+com\arch\judge\validator\ValidationResult.class
+com\arch\judge\validator\TestCaseValidator.class
